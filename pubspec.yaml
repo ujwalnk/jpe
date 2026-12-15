@@ -1,0 +1,51 @@
+name: jpl_moshier_ephemeris_dart
+description: "Flutter FFI plugin for the JPL Moshier Ephemeris native library with direct jme_* API access and bundled mobile plus desktop runtimes."
+version: 2.0.0
+homepage: https://jayeshmepani.github.io/jpl-ephemeris/#lang-dart
+repository: https://github.com/jayeshmepani/jpl-moshier-ephemeris-dart
+documentation: https://jayeshmepani.github.io/jpl-ephemeris/#lang-dart
+issue_tracker: https://github.com/jayeshmepani/jpl-moshier-ephemeris-dart/issues
+funding:
+  - https://github.com/sponsors/jayeshmepani
+topics:
+  - astrology
+  - astronomy
+  - ephemeris
+  - ffi
+  - flutter-plugin
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  windows:
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  ffi: ^2.2.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  ffigen: ^22.0.0
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^11.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.jayeshmepani.jpl_moshier_ephemeris_dart
+        pluginClass: JplMoshierEphemerisDartPlugin
+      ios:
+        pluginClass: JplMoshierEphemerisDartPlugin
+      linux:
+        ffiPlugin: true
+      macos:
+        ffiPlugin: true
+      windows:
+        ffiPlugin: true
